@@ -1,0 +1,47 @@
+# Number Guessing Game
+
+A simple Java console game where the player tries to guess a random number between 1 and 100.
+
+## Features
+
+- Generates a random number from 1 to 100
+- Gives hints after each wrong guess:
+  - `Too high!`
+  - `Too low!`
+- Allows 7 attempts per round
+- Shows the correct number if the player runs out of attempts
+- Supports multiple rounds
+- Tracks total rounds played
+- Calculates a final score based on remaining attempts
+
+## How to Run
+
+Open a terminal in this project folder and compile the Java file:
+
+```bash
+javac project1.java
+```
+
+Then run the game:
+
+```bash
+java project1
+```
+
+## How to Play
+
+1. The game chooses a secret number between 1 and 100.
+2. Enter your guess when asked.
+3. Use the hints to guess the number.
+4. You have 7 attempts in each round.
+5. After each round, type `yes` to play again or `no` to stop.
+
+## Scoring
+
+If you guess correctly, your round score is based on how many attempts you have left.
+
+For example, guessing earlier gives a higher score.
+
+## Project File
+
+- `project1.java` - Main Java source code for the game
